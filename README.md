@@ -2,7 +2,7 @@
   <img src="docs/images/Hornbill.png" alt="Hornbill Logo" width="100%" />
 </p>
 
-<h1 align="center">🐦 Hornbill</h1>
+<h1 align="center">Hornbill</h1>
 
 <p align="center">
   <strong>Fast. Smart. Always up to date.</strong>
