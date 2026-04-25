@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../Hornbill.Core/Hornbill.Core.csproj" />
+    <ProjectReference Include="../Hornbill.Http/Hornbill.Http.csproj" />
+    <ProjectReference Include="../Hornbill.Serialization/Hornbill.Serialization.csproj" />
+    <ProjectReference Include="../Hornbill.Storage/Hornbill.Storage.csproj" />
+  </ItemGroup>
+
+</Project>
