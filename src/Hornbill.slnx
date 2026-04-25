@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Hornbill.Core/Hornbill.Core.csproj" />
+  <Project Path="Hornbill.Http/Hornbill.Http.csproj" />
+  <Project Path="Hornbill.Serialization/Hornbill.Serialization.csproj" />
+  <Project Path="Hornbill.Storage/Hornbill.Storage.csproj" />
+  <Project Path="Hornbill.Tests/Hornbill.Tests.csproj" />
+  <Project Path="Hornbill/Hornbill.csproj" />
+</Solution>
